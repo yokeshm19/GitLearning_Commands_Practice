@@ -1,0 +1,3 @@
+Employee Name: John
+Department: IT
+Salary: 50000
