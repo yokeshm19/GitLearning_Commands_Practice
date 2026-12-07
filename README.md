@@ -7,3 +7,13 @@ This project is created to learn Git practically.
 - Employee management
 - Department management
 - Salary management
+## Features
+
+- Employee management
+- Department management
+- Salary management
+
+## Future Improvements
+
+- Add employee search
+- Add employee deletio
