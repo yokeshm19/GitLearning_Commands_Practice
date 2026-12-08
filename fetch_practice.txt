@@ -1,0 +1,7 @@
+Learning Git Fetch
+
+This file was created directly on GitHub.
+I will retrieve its information using git fetch.
+
+
+from github --> local folder
